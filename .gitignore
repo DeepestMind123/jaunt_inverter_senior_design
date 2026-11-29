@@ -1,0 +1,29 @@
+# MATLAB editor autosaves/backups
+*.autosaves
+*.m~
+*.backups
+
+# Simulink autosaves/backups/cache
+*.autosave
+*.slx.r*
+*.mdl.r*
+*.slxc
+
+# Simulink/MATLAB
+slprj/
+sccprj/
+codegen/
+
+# Packages
+*.mlappinstall
+*.mltbx
+*.ctf
+helpsearch*/
+
+# Artifacts
+octave-workspace
+.MATLABDriveTag
+
+# OS shits
+.DS_Store
+Thumbs.db
