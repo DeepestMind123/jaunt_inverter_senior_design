@@ -2,6 +2,7 @@
 *.autosaves
 *.m~
 *.backups
+*.asv
 
 # Simulink autosaves/backups/cache
 *.autosave
