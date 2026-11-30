@@ -11,3 +11,6 @@ dKp = makeParam(ld.Value*wc.Value, 'single', 'Auto');
 dKi = makeParam(rs.Value*wc.Value, 'single', 'Auto');
 qKp = makeParam(lq.Value*wc.Value, 'single', 'Auto');
 qKi = makeParam(rs.Value*wc.Value, 'single', 'Auto');
+
+%% Low-Speed Open Loop Controller
+speedOpenLoop_pu = makeParam(0.1, 'single', 'Auto');
