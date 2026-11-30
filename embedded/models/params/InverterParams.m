@@ -14,7 +14,5 @@ dqSat = makeParam(vdcMax.Value/sqrt(3)*vdcUsable_pu.Value, 'single', 'Auto');
 idcMax = makeParam(600, 'single', 'Auto');
 iPhaseMax = makeParam(300, 'single', 'Auto'); % phase current limit
 
-
-
 %% Other
 phiM = makeParam(60, 'single', 'Auto'); % phase offset
